@@ -2,8 +2,7 @@
 .venv/
 venv/
 
-# downloaded YOLO weights (fetched automatically on first run)
-*.pt
+
 
 # run output
 *.csv
