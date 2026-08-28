@@ -1,0 +1,16 @@
+# Real-Time Object Detection & Tracking -- dependencies
+#
+# ultralytics ships the YOLOv8 models AND the ByteTrack implementation used by
+# model.track(), so it covers both halves of the pipeline. It pulls in
+# torch/torchvision transitively; the CPU wheels are enough for a laptop webcam.
+ultralytics>=8.3.0
+
+# Webcam capture, drawing primitives and the display window.
+# (ultralytics depends on opencv too, but this project uses it directly, so it
+#  is declared directly.)
+opencv-python>=4.10.0
+
+# Linear-assignment solver ByteTrack uses to match detections to tracks.
+# ultralytics imports it lazily and pip-installs it on first use, which turns
+# the first launch into a surprise download -- pinning it here avoids that.
+lapx>=0.5.2

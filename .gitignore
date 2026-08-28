@@ -1,0 +1,13 @@
+# virtual environment
+.venv/
+venv/
+
+# downloaded YOLO weights (fetched automatically on first run)
+*.pt
+
+# run output
+*.csv
+
+# python
+__pycache__/
+*.py[cod]
